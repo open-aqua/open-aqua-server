@@ -1,0 +1,8 @@
+node_modules
+logs
+.env
+.git
+.github
+*.md
+scripts
+coverage
